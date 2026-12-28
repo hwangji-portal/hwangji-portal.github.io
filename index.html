@@ -39,7 +39,8 @@
   </div>
   <main>
     <div id="loading">일정을 불러오는 중입니다…</div>
-    <iframe id="portal" title="황지고등학교 교직원 일정 공유 포털"></iframe>
+    <!-- credentialless: 구글 계정이 여러 개 로그인된 브라우저에서 "파일을 열 수 없습니다" 오류가 나지 않게, 로그인 정보 없이 연다 -->
+    <iframe id="portal" credentialless title="황지고등학교 교직원 일정 공유 포털"></iframe>
   </main>
   <dialog id="guide" aria-labelledby="guide-title">
     <h2 id="guide-title"></h2>
